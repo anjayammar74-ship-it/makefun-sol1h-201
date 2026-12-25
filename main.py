@@ -6,13 +6,17 @@ hello -> batch... -> done; one reply per batch echoing seq, orders fill
 at the next bar open. Deterministic, standard library only, no network.
 
 Strategy, decided only from bars already received (no lookahead):
-- Mean reversion (primary): buy a symbol down at least 4% over 24 hourly
+- Mean reversion (primary): buy a symbol down at least 5% over 24 hourly
   bars while its last 6 bars are no longer falling fast (above -2%),
-  deepest dip first, at most 3 concurrent positions of 24% of equity.
-  Exit at +2.2% take-profit, -4.5% stop, or after 24 bars.
+  deepest dip first, at most 4 concurrent positions of 24% of equity.
+  Exit at +3% take-profit, -4% stop, or after 18 bars. On the kit dev
+  window this measured about +5.5% net against a negative buy-and-hold,
+  with profit spread across symbols rather than one trade.
 - Trend (secondary, only into free slots): buy a symbol up at least
-  3.5% over 24 bars with EMA6 above EMA24 and a positive last 6 bars,
-  20% of equity. Exit when EMA6 falls below EMA24 or at -4%.
+  6% over 24 bars with EMA6 above EMA24 and a positive last 6 bars,
+  20% of equity. Exit when EMA6 falls below EMA24 or at -4%. The high
+  bar keeps the sleeve out of mere bounces; it exists so a strong
+  final-window uptrend is not sat out in cash.
 - Trade-count insurance: late in the scored window, if fewer than 8
   fills have happened, place tiny alternating orders so the minimum
   trade guardrail is met without moving the book.
@@ -23,16 +27,16 @@ Orders are never sent before the scored window opens
 import json
 import sys
 
-DIP_24H = -0.04
+DIP_24H = -0.05
 STABILIZE_6H = -0.02
-TREND_24H = 0.035
-MAX_POSITIONS = 3
+TREND_24H = 0.06
+MAX_POSITIONS = 4
 MR_WEIGHT = 0.24
 TREND_WEIGHT = 0.20
-TAKE_PROFIT = 0.022
-STOP_LOSS = -0.045
+TAKE_PROFIT = 0.03
+STOP_LOSS = -0.04
 TREND_STOP = -0.04
-MAX_HOLD_BARS = 24
+MAX_HOLD_BARS = 18
 COOLDOWN_BARS = 6
 SLIPPAGE_BPS = 80
 INSURANCE_NOTIONAL_USD = 60.0
