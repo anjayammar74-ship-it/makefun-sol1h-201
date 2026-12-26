@@ -1,8 +1,8 @@
 # Solana 1H Dip-Buy Paper Bot
 
-[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-e74995a9)
-[![rank](https://make.fun/badge/rank/anjayammar74-ship-it/makefun-sol1h-201.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-e74995a9)
-[![reward](https://make.fun/badge/reward/anjayammar74-ship-it/makefun-sol1h-201.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-e74995a9](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/anjayammar74-ship-it/makefun-sol1h-201/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/anjayammar74-ship-it/makefun-sol1h-201/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-e74995a9)
 
 Deterministic paper-trading bot for the make.fun Solana 1H Bar Paper
 Sprint (`u-bryanphan-solana-1h-bar-paper-e74995a9`), speaking the
